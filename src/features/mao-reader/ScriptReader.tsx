@@ -538,7 +538,7 @@ export default function ScriptReader({
 								setActiveErrorKey(undefined)
 							}
 						}} />
-						<span>Display mirror moon for comparison</span>
+						<span>Compare with mirror moon</span>
 						<small>{mirrorAvailable.toLocaleString()} of {summary.lineCount.toLocaleString()} passages available in this script</small>
 					</label>
 					{showMirrorMoon && <div className="comparison-errors-row">
@@ -547,7 +547,7 @@ export default function ScriptReader({
 								setShowErrors(event.target.checked)
 								setActiveErrorKey(undefined)
 							}} />
-							<span>Display mirror moon errors</span>
+							<span>Show errors</span>
 						</label>
 						<small className="comparison-errors-status" aria-live="polite">{errorCount.toLocaleString()} adjudicated errors in this script</small>
 					</div>}

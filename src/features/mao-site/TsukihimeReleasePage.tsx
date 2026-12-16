@@ -35,7 +35,7 @@ export default function TsukihimeReleasePage() {
 									Play online <span aria-hidden="true">→</span>
 								</Link>
 								<Link className="mao-site-button mao-template-button mao-site-button-secondary" href={SCREEN.SCRIPT}>
-									Script <span aria-hidden="true">→</span>
+									Read script <span aria-hidden="true">→</span>
 								</Link>
 							</div>
 							<p className="tsuki-release-compatibility">
@@ -48,9 +48,9 @@ export default function TsukihimeReleasePage() {
 
 				<section className="tsuki-release-strip" aria-label="Release information">
 					<div className="mao-site-shell mao-template-shell tsuki-release-grid">
-						<div><span>Version</span><strong>v2.0.0</strong></div>
-						<div><span>Script coverage</span><strong>Full game</strong></div>
-						<div><span>Passages</span><strong>14,620</strong></div>
+						<div><span>Web version</span><strong>v2.0.0</strong></div>
+						<div><span>Coverage</span><strong>Full game</strong></div>
+						<div><span>Reader passages</span><strong>14,620</strong></div>
 						<div><span>Status</span><strong>Released</strong></div>
 					</div>
 				</section>
@@ -113,7 +113,8 @@ export default function TsukihimeReleasePage() {
 						<div><dt>Special Thanks</dt><dd>gambs</dd></div>
 						<div><dt>Browser Engine</dt><dd><a href={APP_INFO.GITHUB_URL}>Tsukiweb</a></dd></div>
 					</dl>
-				</section>
+        <p className="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the browser and device and a screenshot or passage link.</p>
+      </section>
 			</main>
 
 			<MaoSiteFooter />

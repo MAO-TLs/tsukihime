@@ -107,7 +107,7 @@ export default function MaoReaderShell({
 	useEffect(() => {
 		const previousTitle = document.title
 		const previousValues = new Map<Element, string | null>()
-		const title = page === "audit" ? "mirror moon audit — Tsukihime | MAO Translations" : "Tsukihime script browser | MAO Translations"
+		const title = page === "audit" ? "mirror moon translation audit — Tsukihime | MAO Translations" : "Tsukihime script browser | MAO Translations"
 		const description = page === "audit"
 			? "Browse the source-audited record of mirror moon translation errors, grouped work-wide dossiers, and exact Japanese evidence."
 			: "Read and search the complete Tsukihime script beside the Japanese source, MAO English, and optional mirror moon comparison."
@@ -183,9 +183,10 @@ export default function MaoReaderShell({
 			<header className="mao-reader-header reader-header">
 				<MaoSiteNav currentPage={page} />
 				<div className="mao-reader-intro reader-intro shell">
-					<p className="mao-reader-intro__eyebrow eyebrow">{page === "audit" ? "Source-only editorial audit" : `Script version ${translationVersion}`}</p>
+					<p className="mao-reader-intro__eyebrow eyebrow">{page === "audit" ? "Source-only editorial audit" : `Tsukihime · Script version ${translationVersion}`}</p>
 					<h1>{page === "audit" ? "mirror moon audit" : "Script browser"}</h1>
-					<p>{page === "audit"
+					{page !== "audit" && <label className="reader-help"><input type="checkbox" aria-controls="reader-guide" />Reader help</label>}
+					<p id="reader-guide">{page === "audit"
 						? "Published findings are checked against the Japanese and its scene context. The dossiers collect recurring patterns, with explicit limits on each claim."
 						: `Search all 14,620 aligned passages or read any of the 62 scripts beside the ${translationVersion} MAO English translation. The earlier mirror moon English and its adjudicated source errors can be displayed for comparison.`}</p>
 				</div>
