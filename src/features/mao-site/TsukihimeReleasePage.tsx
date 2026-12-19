@@ -110,7 +110,7 @@ export default function TsukihimeReleasePage() {
 					<dl>
 						<div><dt>Project Lead</dt><dd>MAO</dd></div>
 						<div><dt>Translator</dt><dd>GPT-6 Astra</dd></div>
-						<div><dt>Special Thanks</dt><dd>gambs</dd></div>
+						<div><dt>Special Thanks</dt><dd>The People</dd></div>
 						<div><dt>Browser Engine</dt><dd><a href={APP_INFO.GITHUB_URL}>Tsukiweb</a></dd></div>
 					</dl>
         <p className="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the browser and device and a screenshot or passage link.</p>
